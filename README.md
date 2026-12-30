@@ -6,20 +6,17 @@ This Claude Code plugin adds one agent, `source-checker`. It opens your draft an
 
 The agent can read and search files. It has no editing tools, so it reports problems and leaves the fixing to you.
 
-## Install
-
-```
-claude plugin marketplace add geniuschun-tools/draft-source-checker
-claude plugin install draft-source-checker@geniuschun-tools
-```
-
 ## Try it
 
-The `examples` folder has made-up notes and a draft with four planted mistakes. Open Claude Code in this folder and ask:
+The `examples` folder has made-up notes and a draft with four planted mistakes. From this folder, ask Claude one of these:
 
-> Use the source-checker agent to check examples/draft.md against examples/notes.txt
+> Check examples/draft.md against examples/notes.txt with source-checker
 
-It should find a wrong end time, a wrong seat count, a lunch nobody offered and parking that isn't in the notes.
+> With source-checker, check only the times, seats and prices in examples/draft.md against examples/notes.txt
+
+> With source-checker, list the claims in examples/draft.md that have no source in examples/notes.txt
+
+The first one should find a wrong end time, a wrong seat count, a lunch nobody offered and parking that isn't in the notes.
 
 ## Good for
 
@@ -39,5 +36,9 @@ The plugin has no server, hooks or scripts, and it collects nothing. Claude Code
 ## More from the maker
 
 I also sell the [AI Team Kit](https://geniuschun.gumroad.com/l/gfrgj), which plans, makes and checks work in one command. This plugin works on its own.
+
+## Questions and problems
+
+Open an issue at https://github.com/geniuschun-tools/draft-source-checker/issues. Please leave out private text from your files.
 
 MIT license.

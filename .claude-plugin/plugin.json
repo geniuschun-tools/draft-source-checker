@@ -1,7 +1,7 @@
 {
   "name": "draft-source-checker",
   "displayName": "Draft Source Checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A read-only agent that compares a draft with your own source files and marks each number, date, price and claim OK, WRONG or NO SOURCE.",
   "author": { "name": "geniuschun" },
   "homepage": "https://geniuschun.gumroad.com/l/free-source-checker",
